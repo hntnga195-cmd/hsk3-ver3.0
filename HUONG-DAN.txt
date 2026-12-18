@@ -1,0 +1,6 @@
+HSK 3.0 - Cấp 3, v3
+
+1. Giải nén toàn bộ ZIP. Mở index.html bằng Edge/Chrome. Không di chuyển index.html khỏi thư mục audio và assets.
+2. Để dùng trên điện thoại qua web, triển khai toàn bộ nội dung thư mục lên máy chủ tĩnh (GitHub Pages, Vercel hoặc nơi lưu trữ web của bạn). Không chỉ tải index.html.
+3. Audio workbook và textbook là bản gốc do bạn cung cấp, chuyển sang AAC mono để giảm dung lượng. Dùng nút tua, chỉnh tốc độ và lặp track. Giọng đọc TTS phụ thuộc trình duyệt.
+4. Đáp án đọc/viết là lời giải gợi ý, chưa có khóa đáp án nghe chính thức. Tiến độ lưu trên trình duyệt, không tự đồng bộ thiết bị.
